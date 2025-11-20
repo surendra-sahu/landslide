@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hi-LEWS Uttarakhand | NDMA Presentation</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Outfit:wght@300;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="background-container">
+        <div class="gradient-overlay"></div>
+    </div>
+
+    <main class="presentation-container">
+        
+        <!-- Slide 1: Title -->
+        <section class="slide active" id="slide-1">
+            <div class="content-wrapper center-content">
+                <div class="glass-card title-card">
+                    <h2 class="subtitle">Concept Note for NDMA / MHA</h2>
+                    <h1 class="main-title">Uttarakhand Landslide Early‑Warning & <br>Risk Management Platform</h1>
+                    <div class="divider"></div>
+                    <p class="presenter-info">A Strategic Initiative for Himalayan Safety</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 2: The Challenge -->
+        <section class="slide" id="slide-2">
+            <div class="content-wrapper">
+                <h2 class="slide-title">The Challenge & Strategic Fit</h2>
+                <div class="grid-2-col">
+                    <div class="glass-card stat-card">
+                        <div class="stat-number">22,497</div>
+                        <div class="stat-label">Lives lost to landslides in India (1980–2019)</div>
+                    </div>
+                    <div class="glass-card stat-card">
+                        <div class="stat-number">316+</div>
+                        <div class="stat-label">Deaths in Uttarakhand alone (2015–2024)</div>
+                    </div>
+                    <div class="glass-card stat-card">
+                        <div class="stat-number">22%</div>
+                        <div class="stat-label">Of Uttarakhand is High-Susceptibility Zone</div>
+                    </div>
+                    <div class="glass-card text-card">
+                        <h3>The Gap</h3>
+                        <p>While GSI and NDMA have initiatives, there is no <strong>integrated, operations-grade platform</strong> that fuses mapping, monitoring, and real-time alerts for specific road corridors.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 3: Introducing Hi-LEWS -->
+        <section class="slide" id="slide-3">
+            <div class="content-wrapper center-content">
+                <h2 class="slide-title">Introducing</h2>
+                <h1 class="brand-title">Hi-LEWS Uttarakhand</h1>
+                <p class="brand-subtitle">Himalayan Landslide Early Warning System</p>
+                <div class="glass-card highlight-card">
+                    <p>The <strong>Reference Implementation</strong> of NDMA’s "3 Ms" approach:</p>
+                    <div class="ms-grid">
+                        <div class="m-item">Mapping</div>
+                        <div class="m-item">Monitoring</div>
+                        <div class="m-item">Mitigation</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 4: Core Deliverables -->
+        <section class="slide" id="slide-4">
+            <div class="content-wrapper">
+                <h2 class="slide-title">What Will We Deliver</h2>
+                <div class="grid-2-col">
+                    <div class="glass-card feature-card">
+                        <h3>1. State-wide Hazard Service</h3>
+                        <p>30m resolution Landslide Susceptibility Maps (LSM) using advanced ML (Random Forest/XGBoost).</p>
+                    </div>
+                    <div class="glass-card feature-card">
+                        <h3>2. Corridor Risk Service</h3>
+                        <p>Segment-wise risk scores for NH-7, Char Dham routes, and critical PWD roads.</p>
+                    </div>
+                    <div class="glass-card feature-card">
+                        <h3>3. Site-Specific IoT</h3>
+                        <p>Deep monitoring at 30-40 chronic sites with MEMS, tilt sensors, and AI models.</p>
+                    </div>
+                    <div class="glass-card feature-card">
+                        <h3>4. Early Warning System</h3>
+                        <p>72/48/24-hour risk bulletins and operational dashboards for SDMA & PWD.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 5: Why This is Different -->
+        <section class="slide" id="slide-5">
+            <div class="content-wrapper">
+                <h2 class="slide-title">Why This is Different</h2>
+                <div class="list-container">
+                    <div class="glass-card list-item">
+                        <div class="icon">🚀</div>
+                        <div class="details">
+                            <h3>Service</h3>
+                            <p>It will be an operational service with SLAs, daily bulletins, and CAP feeds.</p>
+                        </div>
+                    </div>
+                    <div class="glass-card list-item">
+                        <div class="icon">🔗</div>
+                        <div class="details">
+                            <h3>Integrated</h3>
+                            <p>Leverages GSI NLSM & RLFS, doesn't duplicate them. Fuses data for actionable insights.</p>
+                        </div>
+                    </div>
+                    <div class="glass-card list-item">
+                        <div class="icon">💰</div>
+                        <div class="details">
+                            <h3>Fundable</h3>
+                            <p>Fits perfectly into NLRM (₹1000 Cr) and NDMF schemes.</p>
+                        </div>
+                    </div>
+                    <div class="glass-card list-item">
+                        <div class="icon">🔄</div>
+                        <div class="details">
+                            <h3>Scalable Blueprint</h3>
+                            <p>Designed to be cloned to Himachal, Sikkim, and other hill states.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 6: Technical Architecture -->
+        <section class="slide" id="slide-6">
+            <div class="content-wrapper">
+                <h2 class="slide-title">High-Level Architecture</h2>
+                <div class="architecture-diagram">
+                    <div class="arch-col">
+                        <div class="arch-header">Ingestion</div>
+                        <div class="arch-box">GSI NLSM</div>
+                        <div class="arch-box">IMD Rainfall</div>
+                        <div class="arch-box">IoT Sensors</div>
+                        <div class="arch-box">Satellite Data</div>
+                    </div>
+                    <div class="arrow">➔</div>
+                    <div class="arch-col">
+                        <div class="arch-header">Analytics Core</div>
+                        <div class="arch-box highlight">ML Susceptibility</div>
+                        <div class="arch-box highlight">Rainfall Thresholds</div>
+                        <div class="arch-box highlight">Deformation AI</div>
+                    </div>
+                    <div class="arrow">➔</div>
+                    <div class="arch-col">
+                        <div class="arch-header">Platform Services</div>
+                        <div class="arch-box">Web Dashboard</div>
+                        <div class="arch-box">CAP Alerts</div>
+                        <div class="arch-box">API Services</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 7: KPIs & Targets -->
+        <section class="slide" id="slide-7">
+            <div class="content-wrapper">
+                <h2 class="slide-title">Commitment Targets (3-Year Pilot)</h2>
+                <div class="kpi-grid">
+                    <div class="glass-card kpi-card">
+                        <h3>Forecast Skill</h3>
+                        <div class="kpi-value">POD ≥ 80%</div>
+                        <div class="kpi-sub">FAR ≤ 25%</div>
+                    </div>
+                    <div class="glass-card kpi-card">
+                        <h3>Road Safety</h3>
+                        <div class="kpi-value">↓ 25%</div>
+                        <div class="kpi-sub">Road Closure Days</div>
+                    </div>
+                    <div class="glass-card kpi-card">
+                        <h3>Life Safety</h3>
+                        <div class="kpi-value">↓ 50%</div>
+                        <div class="kpi-sub">Annual Fatalities</div>
+                    </div>
+                    <div class="glass-card kpi-card">
+                        <h3>Reliability</h3>
+                        <div class="kpi-value">99%</div>
+                        <div class="kpi-sub">Uptime during Monsoon</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 8: Roadmap & Ask -->
+        <section class="slide" id="slide-8">
+            <div class="content-wrapper">
+                <h2 class="slide-title">Roadmap & Ask</h2>
+                <div class="timeline">
+                    <div class="timeline-item">
+                        <div class="time">0-6 Months</div>
+                        <div class="desc">Co-Design & MoUs</div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="time">6-18 Months</div>
+                        <div class="desc">Build Core Platform & State LSM</div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="time">18-30 Months</div>
+                        <div class="desc">Corridor Service & IoT Deployment</div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="time">30-36 Months</div>
+                        <div class="desc">Full Ops & Blueprinting</div>
+                    </div>
+                </div>
+                <div class="glass-card ask-card">
+                    <h3>Total 3-Year Ask</h3>
+                    <div class="ask-amount">₹24–25 Crore</div>
+                    <p>Less than half of a typical per-state NLRM allocation.</p>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <div class="controls">
+        <button id="prev-btn" class="nav-btn">←</button>
+        <div class="progress-bar">
+            <div class="progress-fill" id="progress-fill"></div>
+        </div>
+        <button id="next-btn" class="nav-btn">→</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
